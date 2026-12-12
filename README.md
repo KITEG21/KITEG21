@@ -1,17 +1,14 @@
-# Hi, I'm Gabriel Rodríguez 👋
+# Hi, I'm Gabriel Rodríguez
 
-### Backend Software Engineer | C#/.NET | Distributed Systems | Technical Leadership
+**Backend Software Engineer · C# / .NET · Distributed Systems**
 
-I'm a Backend Software Engineer with **5+ years of experience** building backend applications, REST APIs, and distributed systems using C# and .NET.
+I build production backends in C#/.NET: multi-service platforms, event-driven workflows and APIs that stay maintainable as they grow. I have 4+ years of experience, from independent client work to leading small teams. I work remotely from Joinville, Brazil.
 
-I enjoy designing maintainable architectures, solving complex engineering problems, and building reliable services. My experience includes microservices, event-driven workflows, database optimization, and technical leadership across multi-service projects.
+## What I'm doing now
 
-* 🔭 **Currently focused on:** Backend engineering, .NET, and distributed systems
-* 🏗️ **Architecture:** Microservices, Clean Architecture, CQRS, Domain-Driven Design
-* ⚙️ **Engineering:** REST APIs, event-driven systems, asynchronous processing, performance optimization
-* ☁️ **Infrastructure:** Docker, Azure, CI/CD, and message brokers
-* 🤝 **Interested in:** Backend engineering, distributed systems, developer tools, and AI-assisted software engineering
-* 🌍 **Languages:** Spanish (Native), English (C1), Italian (Intermediate)
+- **Senior Backend Developer at KameleonLabs / Mojito360:** features across 10+ .NET services and Azure Functions on a distributed shipment-tracking platform (SQL Server, MongoDB). I publish and consume domain events with Azure Service Bus, build timer-triggered jobs, built a MongoDB-backed request-logging system, and debug failures across APIs, functions and message flows.
+- **Co-Founder & Technical Lead at Horizon.gh (part-time):** I lead architecture and delivery across several products, including ZitaSmart, a multi-tenant SaaS booking platform for service businesses (it improved booking productivity and reach by 45% by replacing manual processes), and a yacht management platform with a BackOffice.
+- **On the side:** RAG and LLM systems in Python, with a focus on verifiable answers and tested, deterministic logic around the model.
 
 ---
 
