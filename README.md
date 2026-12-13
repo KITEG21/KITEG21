@@ -42,7 +42,7 @@ Open to remote Backend Engineer and AI Engineer roles, and available for U.S. Ea
 - [LinkedIn](https://www.linkedin.com/in/gabriel-esteban-rd/)
 - [gabriel.rodriguezest@gmail.com](mailto:gabriel.rodriguezest@gmail.com)
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=KITEG21&show_icons=true&theme=github_dark_dimmed&hide_border=true" alt="GitHub statistics" />
@@ -51,9 +51,3 @@ Open to remote Backend Engineer and AI Engineer roles, and available for U.S. Ea
 
 ---
 
-## 🌐 Connect with Me
-
-* 💼 LinkedIn: https://www.linkedin.com/in/gabriel-esteban-rd/
-* 💻 GitHub: https://github.com/KITEG21
-* 🌍 Website: https://gabrielrd.me
-* 📧 Email: [gabriel.rodriguezest@gmail.com](mailto:gabriel.rodriguezest@gmail.com)
